@@ -1,0 +1,3728 @@
+{
+  "aluno": {
+    "nome": "Kauã Matheus dos Santos Lima",
+    "matricula": "20261014411",
+    "curso": "Licenciatura em Matemática",
+    "instituicao": "IFRJ – Campus Nilópolis",
+    "curriculo": "LMA1919",
+    "periodoAtual": 2,
+    "cra": 7.1957,
+    "dataHistorico": "22/12/2026",
+    "semestreOferta": "Oferta Atual"
+  },
+  "metas": {
+    "horasObrigatorias": 2862,
+    "horasOptativas": 162,
+    "horasComplementares": 202.5,
+    "horasTotaisCurso": 3226.5,
+    "horasComplementaresRealizadas": 0
+  },
+  "diasSemana": [
+    "Segunda",
+    "Terça",
+    "Quarta",
+    "Quinta",
+    "Sexta",
+    "Sábado"
+  ],
+  "horariosPadrao": [
+    {
+      "id": "M1",
+      "turno": "Manhã",
+      "inicio": "07:10",
+      "fim": "08:40"
+    },
+    {
+      "id": "M2",
+      "turno": "Manhã",
+      "inicio": "09:00",
+      "fim": "10:30"
+    },
+    {
+      "id": "M3",
+      "turno": "Manhã",
+      "inicio": "10:30",
+      "fim": "12:00"
+    },
+    {
+      "id": "T1",
+      "turno": "Tarde",
+      "inicio": "13:00",
+      "fim": "14:30"
+    },
+    {
+      "id": "T2",
+      "turno": "Tarde",
+      "inicio": "14:50",
+      "fim": "16:20"
+    },
+    {
+      "id": "T3",
+      "turno": "Tarde",
+      "inicio": "16:20",
+      "fim": "17:50"
+    },
+    {
+      "id": "N1",
+      "turno": "Noite",
+      "inicio": "17:50",
+      "fim": "19:20"
+    },
+    {
+      "id": "N2",
+      "turno": "Noite",
+      "inicio": "19:20",
+      "fim": "20:50"
+    },
+    {
+      "id": "N3",
+      "turno": "Noite",
+      "inicio": "20:50",
+      "fim": "22:20"
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "LMA19021",
+      "codigo": "LMA19021",
+      "codigoPpc": "MAT020",
+      "nome": "Geometria Analítica",
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Vetores no R² e R³. Produto escalar e produto vetorial. Curvas planas: correspondência entre curvas e equações cartesianas. Reta, circunferência, cônicas. Coordenadas polares. Curvas e superfícies no R³: correspondência entre superfícies e equações. Sistemas de coordenadas no espaço. Planos e retas no R³. Outras superfícies: superfícies de revolução, superfícies quádricas.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.1",
+        "media": 7.2,
+        "frequencia": 94.4,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Cleber Haubrichs dos Santos",
+        "José Vicente Cipriano de Souza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19021-LM1",
+          "turma": "Turma LM1",
+          "professor": "Cleber Santos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19061",
+      "codigo": "LMA19061",
+      "codigoPpc": "MAT023",
+      "nome": "Geometria Plana",
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Ponto, reta, plano. Paralelismo, posições relativas entre retas. Ângulos. Triângulos. Quadriláteros. Polígonos convexos. Círculo e circunferência. Áreas. Isometria.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.1",
+        "media": 6.2,
+        "frequencia": 100,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Eduardo Silva Ferreira"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19061-LM1",
+          "turma": "Turma LM1",
+          "professor": "Cleyton Magalhães",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19038",
+      "codigo": "LMA19038",
+      "codigoPpc": "MAT121",
+      "nome": "Pré-Cálculo",
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Funções: Definição, domínio, imagem, gráfico. Funções injetoras, sobrejetoras e bijetoras. Função composta e função inversa. Funções especiais: polinômios, logaritmos e exponenciais, trigonométricas e trigonométricas inversas. Limites: definição, teoremas sobre limites, limites no infinito, limites infinitos, limites fundamentais, formas indeterminadas. Continuidade de funções.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.1",
+        "media": 6.8,
+        "frequencia": 100,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Alessandro da Silva",
+        "André Timótheo de Menezes Machado",
+        "Bianca da Rocha e Silva Coloneze",
+        "Caroline da Silva Reis Patrão",
+        "Deise Lilian de Oliveira",
+        "Isaque de Souza Rodrigues"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19038-LM1",
+          "turma": "Turma LM1",
+          "professor": "Alessandro Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            }
+          ]
+        },
+        {
+          "turmaId": "LMA19038-EXT1",
+          "turma": "Turma Extra 1",
+          "professor": "Livio Brand",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N3"
+            }
+          ]
+        },
+        {
+          "turmaId": "LMA19038-EXT2",
+          "turma": "Turma Extra 2",
+          "professor": "Kelling Souto",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "T1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "T2"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "T3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19011",
+      "codigo": "LMA19011",
+      "codigoPpc": "LCD002",
+      "nome": "Comunicação e Informação",
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Introdução à comunicação, linguagem e informação. Funções da linguagem. Variação linguística e níveis de linguagem. Língua oral e língua escrita. Tipologia textual. Coesão e coerência textuais. Técnicas de exposição e de argumentação. Técnicas de leitura e interpretação de textos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.1",
+        "media": 7.7,
+        "frequencia": 88.9,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Tátia Áquila Vieira"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19011-LM1",
+          "turma": "Turma LM1",
+          "professor": "Caio Cabral",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19060",
+      "codigo": "LMA19060",
+      "codigoPpc": "ESPXXX",
+      "nome": "Sociologia da Educação",
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação / Pedagógica",
+      "pedagogica": true,
+      "ementa": "Conceitos filosóficos, sociológicos e antropológicos de ser humano e educação. Pensamento clássico e contemporâneo sobre educação. As relações entre Estado, sociedade e escola. A escola como dispositivo de inclusão e exclusão. Relações étnico-raciais, diversidade e ética no cotidiano escolar.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.1",
+        "media": 6.5,
+        "frequencia": 84.6,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Glaucia Marize Amaral"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19060-LM1",
+          "turma": "Turma LM1",
+          "professor": "Fabio Peixoto",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19003",
+      "codigo": "LMA19003",
+      "codigoPpc": "MAT004",
+      "nome": "Álgebra Linear I",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Matrizes: operações, transposição e inversão. Sistemas Lineares: forma escada, classificação, método de Gauss e método de Gauss-Jordan. Determinantes: regra de Laplace, propriedades e regra de Cramer. Espaços vetoriais: subespaços, espaço gerado e conjunto gerador, independência linear, base, dimensão, mudança de base. Transformação linear, núcleo e imagem, representação matricial, semelhança.",
+      "prerequisitos": [
+        "LMA19021"
+      ],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.2",
+        "media": 8.8,
+        "frequencia": 87.5,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Deise Lilian de Oliveira",
+        "José Vicente Cipriano de Souza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19003-LM2",
+          "turma": "Turma LM2",
+          "professor": "Claudio Costa",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19007",
+      "codigo": "LMA19007",
+      "codigoPpc": "MAT012",
+      "nome": "Cálculo I",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Derivada: Definição. Interpretação geométrica e física. Derivadas de funções elementares e transcendentais. Regras de derivação. Funções implícitas e taxas relacionadas. Aplicações de derivadas. Integrais: Antiderivadas e integração indefinida. Mudança de variáveis. Integrais definidas e Teorema Fundamental do Cálculo. Aplicações de integrais definidas. Técnicas de integração. Formas indeterminadas, Regra de L'Hôpital. Integrais impróprias.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.2",
+        "media": 8.3,
+        "frequencia": 97.9,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Alessandro da Silva",
+        "André Timótheo de Menezes Machado",
+        "Edgar Manuel Chipana Huamaní",
+        "José Vicente Cipriano de Souza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19007-LM2",
+          "turma": "Turma LM2",
+          "professor": "Eduardo Ferreira",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            }
+          ]
+        },
+        {
+          "turmaId": "LMA19007-EXT1",
+          "turma": "Turma Extra 1",
+          "professor": "Anderson Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19055",
+      "codigo": "LMA19055",
+      "codigoPpc": "MATXXX",
+      "nome": "Lógica e Conjuntos",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "O conceito informal de conjunto: elementos, pertinência, subconjuntos, operações básicas (união, interseção, diferença, complemento, produto cartesiano) e suas propriedades e representação. Conjuntos numéricos. Relações. O conceito informal de função: domínio, contradomínio e imagem, tipos de função (injetiva, bijetiva e sobrejetiva). Relação binária e a definição formal de função. Relações inversas e funções inversas. Noções de lógica formal: proposição, negação, conectivos, relação de implicação e equivalência, sentenças abertas e quantificadores. O conceito de demonstração matemática. Falácias lógicas e falsos paradoxos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.2",
+        "media": 7.2,
+        "frequencia": 87.5,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "LMA19055-LM2",
+          "turma": "Turma LM2",
+          "professor": "Anderson Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19056",
+      "codigo": "LMA19056",
+      "codigoPpc": "ESPXXX",
+      "nome": "Filosofia da Educação",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação / Pedagógica",
+      "pedagogica": true,
+      "ementa": "Conceitos fundamentais de Filosofia da Educação, suas práticas e consequências na educação contemporânea: Contexto geral das escolas filosóficas e a educação; Kant e a Pedagogia; O Naturalismo de Rousseau e a Educação; Positivismo e Ideologia no ensino de \"ciências exatas\"; A filosofia de Ortega y Gasset e a Educação; A crise da Educação segundo Hannah Arendt; Teoria Crítica e Educação (Adorno e Benjamin); A Docência e a Filosofia da Diferença (Nietzsche e Deleuze). Questões de Educação, ideologia, ética e política no Brasil contemporâneo.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.2",
+        "media": 7.2,
+        "frequencia": 93.8,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "LMA19056-LM2",
+          "turma": "Turma LM2",
+          "professor": "Marlon Baptista",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19026",
+      "codigo": "LMA19026",
+      "codigoPpc": "ESP121",
+      "nome": "História, Políticas e Legislação da Educação",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação / Pedagógica",
+      "pedagogica": true,
+      "ementa": "Aspectos contextuais da história da educação no Brasil: origem e desenvolvimento da escola e dos processos educacionais. Organização e funcionamento do sistema educacional brasileiro. Políticas públicas para a educação e suas relações com as políticas econômicas, culturais, científicas e tecnológicas. Legislação aplicável à educação. Especificidades históricas, políticas e legais da Educação Básica, Educação Profissional, Educação de Jovens e Adultos, Inclusão e Diversidade.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Sandra da Silva Vianna"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19026-LM2",
+          "turma": "Turma LM2 (LM e LQ)",
+          "professor": "Sandra Viana",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19040",
+      "codigo": "LMA19040",
+      "codigoPpc": "LCD122",
+      "nome": "Produção de Textos Acadêmicos",
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Coesão e coerência textuais. Tipologia textual. Técnicas de exposição e de argumentação. Texto acadêmico. Leitura, análise e produção de textos.",
+      "prerequisitos": [
+        "LMA19011"
+      ],
+      "historico": {
+        "concluida": true,
+        "semestre": "2026.2",
+        "media": 8.5,
+        "frequencia": 100,
+        "situacao": "APR"
+      },
+      "professoresAnteriores": [
+        "Tátia Áquila Vieira"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19040-LM2",
+          "turma": "Turma LM2",
+          "professor": "Ana Cristina Araujo",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19004",
+      "codigo": "LMA19004",
+      "codigoPpc": "MAT005",
+      "nome": "Álgebra Linear II",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Autovalores e autovetores, polinômio característico, diagonalização de matrizes e operadores. Produto interno, norma, conjuntos ortogonais e ortonormais, Gram-Schmidt. Soma e interseção de subespaços, complemento ortogonal. Operadores ortogonais, auto adjuntos e Teorema Espectral. Formas bilineares e quadráticas.",
+      "prerequisitos": [
+        "LMA19003"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Bianca da Rocha e Silva Coloneze"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19004-LM3",
+          "turma": "Turma LM3",
+          "professor": "Tiago Reis",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19008",
+      "codigo": "LMA19008",
+      "codigoPpc": "MAT013",
+      "nome": "Cálculo II",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Funções de várias variáveis. Diferencial, derivadas direcionais, gradiente, jacobiana. Funções implícitas. Máximos e mínimos. Gradiente, divergente, rotacional. Integrais múltiplas. Coordenadas polares, cilíndricas e esféricas. Mudança de variáveis em integrais múltiplas. Integral de linha e de superfície. Teoremas de Green, Gauss e Stokes.",
+      "prerequisitos": [
+        "LMA19007",
+        "LMA19021"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Eduardo Guedes de Matos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19008-LM3",
+          "turma": "Turma LM3",
+          "professor": "Eduardo Matos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19020",
+      "codigo": "LMA19020",
+      "codigoPpc": "MAT019",
+      "nome": "Fundamentos de Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Noções de lógica: proposição, negação, conectivos, relação de implicação e equivalência, sentenças abertas e quantificadores. Conjuntos, elementos, pertinência, subconjuntos. União, interseção, diferença, complemento, propriedades. Conjuntos numéricos. Produto cartesiano, relação binária, domínio, imagem, relações inversas, relações de equivalência. Conceito e definição de função. Números naturais e Princípio da Indução Finita.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Anderson Brasil da Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19020-LM3",
+          "turma": "Turma LM3",
+          "professor": "Anderson Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19014",
+      "codigo": "LMA19014",
+      "codigoPpc": "EP006",
+      "nome": "Didática",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação / Pedagógica",
+      "pedagogica": true,
+      "ementa": "Educação à luz da Teoria Crítica da formação humana e Didática. Comenius e os fundamentos históricos da Didática. A Didática como campo de estudo e suas questões atuais. Transposição didática e a relação professor-aluno à luz da Psicanálise. Tendências pedagógicas e saberes docentes instrumentais: o currículo, a aula, o planejamento e a avaliação escolar.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Patrícia Maneschy Duarte da Costa"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19014-LM3",
+          "turma": "Turma LM3 (LQ e LM)",
+          "professor": "Janaina Corenza",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19045",
+      "codigo": "LMA19045",
+      "codigoPpc": "ESPXXX",
+      "nome": "Psicologia da Educação",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação / Pedagógica",
+      "pedagogica": true,
+      "ementa": "Processos histórico-culturais e produção de subjetividade. Perspectivas críticas em Psicologia educacional. A produção do fracasso escolar. Desenvolvimento e aprendizagem a partir de Skinner, Piaget, Vygotsky e Ausubel: implicações para a prática pedagógica. Temáticas contemporâneas em Psicologia e Educação.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "LMA19045-LM3",
+          "turma": "Turma LM3",
+          "professor": "Veridiana Gatto",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19028",
+      "codigo": "LMA19028",
+      "codigoPpc": "TID001",
+      "nome": "Introdução à Programação",
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Computação",
+      "pedagogica": false,
+      "ementa": "História da computação, hardware e software, sistemas operacionais, linguagens de programação. Algoritmos e fluxogramas. Programação pascal: estrutura, comandos write e writeln, tipos de dados básicos, operadores aritméticos e de atribuição, precedência de operadores, comandos read e readln, o código ascii e funções de caracter, declaração if, operadores relacionais e lógicos, comandos de repetição, funções e procedimentos, variáveis locais e globais, arrays, strings, tipos enumerados e registros.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Rafael Baptista"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19028-LM3",
+          "turma": "Turma LM3",
+          "professor": "Leonardo Nardi",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T/PL"
+    },
+    {
+      "id": "LMA19001",
+      "codigo": "LMA19001",
+      "codigoPpc": "MAT001",
+      "nome": "Álgebra I",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Conjunto N dos números naturais, Princípio da Indução Finita. O anel dos inteiros Z, divisibilidade, ideais, fatoração única, números primos, divisão euclideana, algoritmo de Euclides para o cálculo do MDC. Classes residuais de inteiros e congruências, aritmética modular, Teorema Chinês dos Restos, função FI de Euler.",
+      "prerequisitos": [
+        "LMA19020"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Anderson Brasil da Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19001-LM4",
+          "turma": "Turma LM4",
+          "professor": "Tiago Reis",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19009",
+      "codigo": "LMA19009",
+      "codigoPpc": "MAT014",
+      "nome": "Cálculo III",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Sequências e séries de números. Testes de convergência. Séries de potência e raio de convergência. Séries de Taylor. Equações diferenciais elementares de 1ª ordem. Equações diferenciais lineares de ordem maior que um e com coeficientes constantes. Aplicações de EDO's à Física e Química. Transformada de Laplace.",
+      "prerequisitos": [
+        "LMA19008"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Edgar Manuel Chipana Huamaní",
+        "José Vicente Cipriano de Souza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19009-LM4",
+          "turma": "Turma LM4 (LM)",
+          "professor": "Edgar Huamaní",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19027",
+      "codigo": "LMA19027",
+      "codigoPpc": "ESP021",
+      "nome": "Informática no Ensino da Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Uso do computador no ensino da matemática. Applets e Softwares para o ensino de Matemática, em particular o Geogebra e aplicações para o ensino de Matemática Escolar em nível Básico. Avaliação de Software educativo, Uso de calculadoras. Introdução ao conceito de objetos de aprendizagem: conceituações e prerrogativas teóricas da pesquisa sobre métodos instrucionais em aprendizagem com foco no uso de softwares e outras tecnologias. Pesquisas sobre ensino e aprendizado com as Tecnologias de Informação e Comunicação (TIC). Saberes docentes e implicações sociais e éticas no uso das TIC.",
+      "prerequisitos": [
+        "LMA19028"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "André Luiz Souza Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19027-LM4",
+          "turma": "Turma LM4",
+          "professor": "Cleyton Magalhães",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19046",
+      "codigo": "LMA19046",
+      "codigoPpc": "FISXXX",
+      "nome": "Introdução à Mecânica",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Física",
+      "pedagogica": false,
+      "ementa": "SISTEMAS DE MEDIDAS: Unidades, Sistema Internacional de Unidades e outros sistemas de unidades; conversão de unidades; Dimensões e grandezas físicas; Notação científica; Algarismos significativos e ordens de grandeza; MOVIMENTO EM UMA DIMENSÃO: Deslocamento, velocidade e velocidade escalar; Aceleração; Movimento com aceleração constante; MOVIMENTOS EM DUAS E TRÊS DIMENSÕES: Vetor deslocamento; Posição, velocidade e aceleração; Movimento dos projéteis; LEIS DE NEWTON: Primeira lei de Newton; Segunda lei de Newton; Força peso; Terceira lei de Newton; Forças da natureza; APLICAÇÕES DAS LEIS DE NEWTON: Força de atrito; Movimento circular; Forças de arraste; TRABALHO E ENERGIA: Trabalho e energia cinética; Trabalho e energia em três dimensões; Potência; Energia potencial.",
+      "prerequisitos": [
+        "LMA19007",
+        "LMA19021"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Carlos André de Castro Perez",
+        "Vitor Luiz Bastos de Jesus"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19046-LM4",
+          "turma": "Turma LM4 (LAB + TEO)",
+          "professor": "Erick Santos / Alexandre Oliveira",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            }
+          ],
+          "observacao": "LAB (Qua 20:50–22:20): Erick Santos • TEO (Sex 17:50–20:50): Alexandre Oliveira"
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T/PL/PE"
+    },
+    {
+      "id": "LMA19029",
+      "codigo": "LMA19029",
+      "codigoPpc": "ESP70",
+      "nome": "Libras",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Definição de Libras, cultura e comunidade surda. Escuta Brasil. Batismo do sinal pessoal. Expressões faciais afetivas, e expressões faciais específicas: interrogativas, exclamativas, negativas e afirmativas. Homonímia e Polissemia. Quantidade, número cardinal e ordinal. Valores (monetários). Estruturas interrogativas. Uso do espaço e comparação. Classificadores para formas. Classificadores descritivos para objetivos. Localização espacial e temporal. Advérbio de tempo. Famílias.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Fabiano Guimarães da Rocha"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19029-LM4",
+          "turma": "Turma LM4 (Regular)",
+          "professor": "Fabiano Rocha",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        },
+        {
+          "turmaId": "LMA19029-EXT",
+          "turma": "Turma Extra (LM, LQ, LF)",
+          "professor": "Fabiano Rocha",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19048",
+      "codigo": "LMA19048",
+      "codigoPpc": "ESPXXX",
+      "nome": "Práticas Pedagógicas de Aritmética",
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "1-Contagem e Número Natural; sistemas de Numeração; Operações com Naturais: significados, propriedades e algoritmos; A abordagem de números naturais na Educação Básica e a importância de utilizar diferentes atividades de sala de aula. 2-Números Inteiros e sua abordagem na Educação Básica. 3-Múltiplos e divisores; números primos; Critérios de divisibilidade; Máximo divisor comum e mínimo múltiplo comum; decomposição em fatores primos; O estudo de Múltiplos e Divisores a partir de atividades investigativas e jogos para a Educação Básica. 4-Números Racionais: A necessidade de extensão dos naturais aos racionais positivos; Representação do número racional e significados; Operações e seus algoritmos; representação decimal; A abordagem de Números Racionais na Educação Básica. 5-Números Reais: Incomensurabilidade e número Irracional; O modelo geométrico da reta real; A abordagem de Números reais na Educação básica. 6- Recursos didáticos para abordagem de números na Educação Básica.",
+      "prerequisitos": [
+        "LMA19014"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Marcelo Silva Bastos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19048-LM4",
+          "turma": "Turma LM4",
+          "professor": "Vilmar Fonseca",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19002",
+      "codigo": "LMA19002",
+      "codigoPpc": "MAT002",
+      "nome": "Álgebra II",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Anéis, domínios e corpos. Subanéis, ideais e anéis quocientes. Homomorfismo de anéis. Anéis de polinômios: algoritmo da divisão, ideais principais e MDC, polinômios irredutíveis, fatoração única, Lema de Gauss, Critérios de Eisenstein e Redução à Zp. Grupos, subgrupos, classes laterais, Teorema de Lagrange, grupos quocientes, homomorfismos de grupos.",
+      "prerequisitos": [
+        "LMA19001"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Heitor Achilles Dutra da Rosa"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19002-LM5",
+          "turma": "Turma LM5",
+          "professor": "Anderson Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19010",
+      "codigo": "LMA19010",
+      "codigoPpc": "MAT016",
+      "nome": "Cálculo Numérico",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Introdução: Natureza e objetivo do cálculo numérico. Algoritmos. Arredondamentos, erros, algarismos significativos e exatos. Sistemas Lineares. Resolução numérica de equações algébricas e transcendentes. Interpolação polinomial. Integração numérica.",
+      "prerequisitos": [
+        "LMA19007",
+        "LMA19003",
+        "LMA19028"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Kelling Cabral Souto"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19010-LM5",
+          "turma": "Turma LM5",
+          "professor": "Kelling Souto",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T/PL"
+    },
+    {
+      "id": "LMA19057",
+      "codigo": "LMA19057",
+      "codigoPpc": "ESPXXX",
+      "nome": "Educação em Direitos Humanos",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Educação",
+      "pedagogica": false,
+      "ementa": "Fundamentos históricos dos Direitos Humanos, conceito de Direitos Humanos, Cidadania e Democracia: Direitos civis e políticos, Direitos econômicos e sociais, Direitos Difusos; Conhecendo a legislação: A Declaração Universal dos Direitos Humanos, A legislação e os Direitos Humanos no Brasil, Movimentos sociais e Direitos Humanos no Brasil, Direitos Humanos e Educação Inclusiva, Direitos Humanos e Educação para a Diversidade e Direitos Humanos e Prática docente.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Rosália de Oliveira Lemos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19057-LM5",
+          "turma": "Turma LM5 (LM e LQ)",
+          "professor": "Sandra Viana",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 7,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19015",
+      "codigo": "LMA19015",
+      "codigoPpc": "ESTSUP1",
+      "nome": "Estágio I",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 135,
+      "creditos": 2,
+      "area": "Estágio Supervisionado",
+      "pedagogica": false,
+      "ementa": "Atividade obrigatória de estágio supervisionado na Educação Básica (27h de encontros semanais de supervisão e 108h de atividades práticas em unidade escolar), abrangendo: conhecimento da realidade, reflexão sobre a realidade, identificação de situações para proposta pedagógica, desenvolvimento, aplicação, avaliação e conclusão.",
+      "prerequisitos": [],
+      "prerequisitoEspecial": {
+        "tipo": "estagio1",
+        "descricao": "Cumprir todas as 5 disciplinas pedagógicas obrigatórias (Sociologia, Filosofia, História/Políticas/Legislação, Didática e Psicologia da Educação) e, pelo menos, 75% dos créditos das demais obrigatórias até o 4º período."
+      },
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Marcelo Silva Bastos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19015-LM5",
+          "turma": "Turma LM5",
+          "professor": "Rafael Vaz",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "Estágio"
+    },
+    {
+      "id": "LMA19047",
+      "codigo": "LMA19047",
+      "codigoPpc": "FISXXX",
+      "nome": "Física para Licenciatura em Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Física",
+      "pedagogica": false,
+      "ementa": "DINÂMICA: Conservação da energia; Sistema de partículas e conservação do momento linear; Rotação. ELETROSTÁTICA: Distribuições discretas de carga; Distribuições contínuas de carga; Potencial elétrico. ELETRODINÂMICA: Corrente elétrica e circuitos de corrente contínua; Campo magnético; O campo magnético de correntes (Biot-Savart, Gauss para magnetismo, Ampère, Faraday, indutância, circuitos LR e RLC).",
+      "prerequisitos": [
+        "LMA19046",
+        "LMA19008"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Érico Rodrigues Dourado",
+        "Marco Adriano Dias"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19047-LM5",
+          "turma": "Turma LM5",
+          "professor": "Raphael Francisco",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19035",
+      "codigo": "LMA19035",
+      "codigoPpc": "ESP026",
+      "nome": "Metodologia do Ensino de Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "A evolução do ensino da Matemática no Brasil. Trajetória. Matemática Moderna. Quadro atual. Perspectivas e dificuldades. Componentes básicas para o ensino da Matemática. As propostas curriculares oficiais do Ensino Fundamental e Médio (PCN e OCN). Tendências pedagógicas do ensino da Matemática (Investigação Matemática, Modelagem Matemática, Resolução de Problemas, Análise de Erros, Etnomatemática, Matemática Crítica, uso da História da Matemática, uso de Jogos, uso de Tecnologia, Projetos e interdisciplinaridade). Recursos. Análise e crítica de livros didáticos: aspectos da avaliação, qualidades, adequação à realidade. Avaliações de larga escala.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "José Carlos Gaspar"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19035-LM5",
+          "turma": "Turma LM5",
+          "professor": "Marcelo Silva Bastos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19050",
+      "codigo": "LMA19050",
+      "codigoPpc": "ESPXXX",
+      "nome": "Práticas Pedagógicas de Geometria",
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Considerações sobre a condição atual das orientações curriculares e de ensino para o Ensino Básico (PCN, OCN, DCNEM e Novo Ensino Médio). Tendências de ensino e aprendizagens em pesquisas no Brasil e no mundo. Desenvolvimento de conteúdos de matemática do 1º ao 9º ano nos campos Espaço e Forma e Grandezas e Medidas. Ângulos, Congruência, Semelhança, Teorema de Pitágoras, Razões Trigonométricas, Trigonometria na circunferência, funções, equações e inequações trigonométricas. Introdução à Teoria de Van Hiele. Uso e confecção de instrumentos (Transferidor, Teodolito, Calculadoras, Softwares). Jogos e atividades lúdicas. Dobraduras e Geometria.",
+      "prerequisitos": [
+        "LMA19014",
+        "LMA19061"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "André Luiz Souza Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19050-LM5",
+          "turma": "Turma LM5",
+          "professor": "Rafael Vaz",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19062",
+      "codigo": "LMA19062",
+      "codigoPpc": "MAT022",
+      "nome": "Geometria Espacial",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Conceitos primitivos e postulados. Pontos, retas, planos e espaço. Determinação de um plano. Posições relativas entre retas e planos. Diedros, triedos e poliedros. Poliedros regulares de Platão. Relação de Euler. Principais figuras espaciais. Superfícies e sólidos de revolução.",
+      "prerequisitos": [
+        "LMA19061",
+        "LMA19020"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Eduardo Silva Ferreira"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19062-LM6",
+          "turma": "Turma LM6",
+          "professor": "Eduardo Ferreira",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19058",
+      "codigo": "LMA19058",
+      "codigoPpc": "MATXXX",
+      "nome": "Matemática Finita",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Análise Combinatória: Fatorial, Princípio Fundamental da Contagem, combinações (simples e completa), permutações (simples, com elementos repetidos, circular e caótica), casos especiais de contagem (lemas de Kaplansky, princípio da reflexão, princípio da inclusão-exclusão, princípio das gavetas). Introdução à teoria de Grafos. Aplicação de grafos na educação básica.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "LMA19058-LM6",
+          "turma": "Turma LM6",
+          "professor": "Jose Gaspar",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19039",
+      "codigo": "LMA19039",
+      "codigoPpc": "MAT028",
+      "nome": "Probabilidade e Estatística",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "1 - Introdução à Estatística, Amostragem, Principais Tipos de Amostras; 2 - Descrição, Exploração e Comparação de Dados; 3 - Probabilidade; 4 - Variáveis Aleatórias Discretas; 5 - Variáveis Aleatórias Contínuas; 6 – Distribuição de Amostragem, Teorema do Limite Central e Estimação de Parâmetros; 7 - Teste de Hipóteses.",
+      "prerequisitos": [
+        "LMA19007"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Cláudio Bispo de Jesus Costa"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19039-LM6",
+          "turma": "Turma LM6",
+          "professor": "Sheila Neves",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Sexta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19016",
+      "codigo": "LMA19016",
+      "codigoPpc": "ESTSUP2",
+      "nome": "Estágio II",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 135,
+      "creditos": 2,
+      "area": "Estágio Supervisionado",
+      "pedagogica": false,
+      "ementa": "Segunda etapa do estágio supervisionado obrigatório (27h de supervisão semanal e 108h de prática docente em escola conveniada). Exige cumprimento de no mínimo 80% da carga horária prevista para o Estágio I.",
+      "prerequisitos": [
+        "LMA19015"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "André Luiz Souza Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19016-LM6",
+          "turma": "Turma LM6",
+          "professor": "Andre Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "Estágio"
+    },
+    {
+      "id": "LMA19037",
+      "codigo": "LMA19037",
+      "codigoPpc": "ESP126",
+      "nome": "Pesquisa em Ensino de Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "O conhecimento e seus níveis. A pesquisa científica. A metodologia científica. Gêneros de textos acadêmicos. Normas da ABNT. Estudo das principais correntes de pesquisa no Ensino de Matemática (Engenharia Didática, Teoria dos Campos Conceituais, Aprendizagem Significativa, entre outros). Obstáculos Epistemológicos da Aprendizagem em Matemática.",
+      "prerequisitos": [
+        "LMA19040"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "José Carlos Gaspar"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19037-LM6",
+          "turma": "Turma LM6",
+          "professor": "Aline Farves",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19051",
+      "codigo": "LMA19051",
+      "codigoPpc": "ESPXXX",
+      "nome": "Práticas Pedagógicas de Análise",
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "O conceito e a definição de função. Formas de representação (verbal, analítica e gráfica). Níveis de compreensão do conceito de função. PCN's, BNCC e o ensino de funções. Ensino de funções afins, quadráticas, polinomiais, exponenciais e logarítmicas. Modelagem matemática e funções. Elaboração de atividades para os ensinos fundamental II e médio com metodologias diferenciadas e softwares de matemática dinâmica. Análise de livros didáticos.",
+      "prerequisitos": [
+        "LMA19014",
+        "LMA19035"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Heitor Achilles Dutra da Rosa"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19051-LM6",
+          "turma": "Turma LM6",
+          "professor": "Vilmar Fonseca",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19052",
+      "codigo": "LMA19052",
+      "codigoPpc": "MATXXX",
+      "nome": "Análise Real",
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "cargaHoraria": 81,
+      "creditos": 6,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Conjuntos enumeráveis e não-enumeráveis. O corpo ordenado e completo dos números reais. Sequências de números reais. Noções de topologia na reta. Limite e continuidade de funções reais de variável real. Derivadas.",
+      "prerequisitos": [
+        "LMA19009",
+        "LMA19001"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Anderson Brasil da Silva",
+        "Edgar Manuel Chipana Huamaní"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19052-LM7",
+          "turma": "Turma LM7",
+          "professor": "Edgar Huamaní",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19053",
+      "codigo": "LMA19053",
+      "codigoPpc": "MATXXX",
+      "nome": "Construções Geométricas I",
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Construções elementares: paralelas, perpendiculares, mediatriz, bissetriz, segmentos congruentes e proporcionais, ângulos e construção de triângulos, quadriláteros e polígonos; Lugares Geométricos; expressões algébricas quarta proporcional, terceira proporcional, média geométrica; Construções aproximadas: retificação e divisão de circunferência, polígonos regulares inscritos; Transformações geométricas: homotetia; Circunferência: tangente; Concordância de retas e arcos. Curvas cônicas: elipse, parábola e hipérbole; Introdução à geometria projetiva; Desenhos em Profundidade: perspectiva cavaleira e isométrica.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Eduardo Silva Ferreira",
+        "Vera Lúcia Rangel de Souza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19053-LM7",
+          "turma": "Turma LM7",
+          "professor": "Andre Silva",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 2,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19017",
+      "codigo": "LMA19017",
+      "codigoPpc": "ESTSUP3",
+      "nome": "Estágio III",
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "cargaHoraria": 135,
+      "creditos": 2,
+      "area": "Estágio Supervisionado",
+      "pedagogica": false,
+      "ementa": "Terceira e última etapa do estágio supervisionado obrigatório (27h de supervisão semanal e 108h de prática docente em unidade escolar). Exige cumprimento de no mínimo 80% da carga horária total prevista para os Estágios I e II.",
+      "prerequisitos": [
+        "LMA19015",
+        "LMA19016"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "José Carlos Gaspar"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19017-LM7",
+          "turma": "Turma LM7",
+          "professor": "Jose Gaspar",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "Estágio"
+    },
+    {
+      "id": "LMA19054",
+      "codigo": "LMA19054",
+      "codigoPpc": "ESPXXX",
+      "nome": "Práticas Pedagógicas de Tratamento da Informação",
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "PCN's e BNCC: bloco tratamento da informação; Literacia; Letramento matemático; Letramento Matemático na EJA; Multiletramento; Raciocínio e pensamento estatístico; Infográficos; Leitura e interpretação quantitativa e qualitativa de tabelas e gráficos; Medidas de tendência central e dispersão. Cálculo de chances e probabilidade contínua, geométrica, teórica vs experimental; Simulações; Elaboração de atividades para os ensinos fundamental II e médio e análise de livros didáticos.",
+      "prerequisitos": [
+        "LMA19014",
+        "LMA19035"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Antônio Carlos Bastos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19054-LM7",
+          "turma": "Turma LM7",
+          "professor": "Jose Gaspar",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19042",
+      "codigo": "LMA19042",
+      "codigoPpc": "LMTCC1",
+      "nome": "Trabalho de Conclusão de Curso I",
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "TCC",
+      "pedagogica": false,
+      "ementa": "Delimitação do tema, desenho de estudo e planejamento do trabalho de conclusão de curso. Cronograma do trabalho de pesquisa. Trabalhos científicos: redação, linguagem e normas técnicas (ABNT). Ética e bioética na pesquisa científica. Pesquisa em bases de dados. Desenvolvimento de instrumentos de pesquisa. Apresentação dos projetos de Trabalho de Conclusão de Curso. Levantamento, análise e construção de banco de dados, revisão bibliográfica e redação.",
+      "prerequisitos": [
+        "LMA19037"
+      ],
+      "prerequisitoEspecial": {
+        "tipo": "tcc1",
+        "descricao": "Concluir Pesquisa em Ensino de Matemática e cumprir 75% dos créditos referentes aos componentes curriculares obrigatórios até o 6º período, inclusive."
+      },
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Heitor Achilles Dutra da Rosa",
+        "José Carlos Gaspar"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19042-LM7",
+          "turma": "Turma LM7",
+          "professor": "Jose Gaspar",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19049",
+      "codigo": "LMA19049",
+      "codigoPpc": "MATXXX",
+      "nome": "Introdução aos Números Complexos",
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "O conceito de número complexo. A forma algébrica. Imersão dos reais no conjunto dos complexos. Operações básicas (soma, diferença, produto e quociente) e suas propriedades algébricas. Potências inteiras de i. O conjugado, o módulo e suas propriedades básicas. O plano de Argand-Gauss. Interpretação geométrica das operações com números complexos. A forma trigonométrica. As fórmulas de Moivre. A função exponencial complexa e sua relação com a função cis. A equação de Euler. As funções trigonométricas complexas.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Anderson Brasil da Silva"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19049-LM8",
+          "turma": "Turma LM8",
+          "professor": "Tiago Reis",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 1,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19025",
+      "codigo": "LMA19025",
+      "codigoPpc": "ESP016",
+      "nome": "História e Filosofia da Ciência",
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Ciências Humanas",
+      "pedagogica": false,
+      "ementa": "História da Ciência Antiga: das origens à Grécia; Introdução à Filosofia da Ciência: a filosofia da natureza de Platão e Aristóteles; O Método Científico (hipóteses, leis e teorias científicas); Ciência Natural - os pressupostos filosóficos; O Positivismo Lógico; As ideias de Popper; A Filosofia de Thomas Kuhn; As Ideias de Lakatos e Feyerabend; Lógica e Ordenação do Pensamento; O Método Indutivo no Renascimento Científico: Bacon, Galileu e Newton.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Verônica Pimenta Velloso"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19025-LM8",
+          "turma": "Turma LM8",
+          "professor": "Alexandre Maia",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 6,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19024",
+      "codigo": "LMA19024",
+      "codigoPpc": "ESP016",
+      "nome": "História da Matemática",
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Idade Antiga: Matemática na Grécia. Idade Média. Idade Moderna. Invenção e impacto da Geometria Analítica. O Cálculo e problemas na sua fundamentação. As Geometrias Não-Euclidianas. Teoria dos Conjuntos e o infinito. As correntes filosóficas do século XX: Logicismo, Estruturalismo e Intuicionismo. Teorema de Gödel. Computação científica.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Antônio Carlos Bastos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19024-LM8",
+          "turma": "Turma LM8",
+          "professor": "Cleber Santos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Quinta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 5,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "LMA19043",
+      "codigo": "LMA19043",
+      "codigoPpc": "LMTCC2",
+      "nome": "Trabalho de Conclusão de Curso II",
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "TCC",
+      "pedagogica": false,
+      "ementa": "Levantamento, análise e construção de banco de dados, revisão bibliográfica e redação. Pesquisa em bases de dados e/ou campo. Análise de dados, discussão dos resultados e conclusão nos trabalhos finais de curso. Apresentação do trabalho de conclusão de curso. Recursos didáticos e audiovisuais.",
+      "prerequisitos": [
+        "LMA19042"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Heitor Achilles Dutra da Rosa",
+        "José Carlos Gaspar"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19043-LM8",
+          "turma": "Turma LM8",
+          "professor": "Marcelo Silva Bastos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 4,
+      "tipoAula": "T"
+    },
+    {
+      "id": "LMA19059",
+      "codigo": "LMA19059",
+      "codigoPpc": "MATXXX",
+      "nome": "Educação Financeira",
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Porcentagem; Juros simples; Descontos simples; Juros compostos; Estudo das taxas; Convenções linear e exponencial; Descontos compostos; Rendas certas – anuidades; Sistemas de amortização de empréstimos; Educação financeira no âmbito individual (situações de curto, médio e longo prazo); Educação financeira no âmbito social.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Kelling Cabral Souto"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "LMA19059-LM8",
+          "turma": "Turma LM8",
+          "professor": "Rafael Vaz",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ],
+      "fluxogramaRow": 3,
+      "tipoAula": "T/PE"
+    },
+    {
+      "id": "OPT01589",
+      "codigo": "OPT01589",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos de Matemática do Ensino Médio",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Expressões algébricas: conceito, valor numérico, potenciação e radiciação, operações entre monômios e polinômios, produtos notáveis, fatoração, simplificação de frações algébricas e solução de equações algébricas. Polinômios: divisão pelo Método de Briot-Ruffini, Teorema do Resto, fatoração e estudo do sinal. Módulo: equações e inequações modulares. Potência de expoente racional. Logaritmo: conceito, propriedades e equações. Trigonometria no triângulo retângulo, ciclo trigonométrico, Lei dos Senos e Lei dos Cossenos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": "2026.1",
+        "media": 5.8,
+        "frequencia": 100,
+        "situacao": "REP"
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT01589-LM1",
+          "turma": "Turma dos Ingressantes (LM)",
+          "professor": "Livio Brand",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-ESP050",
+      "codigo": "ESP050",
+      "codigoPpc": "ESP050",
+      "nome": "Educação Inclusiva",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Evolução histórica da Educação Especial e Inclusiva. Diversidade e Deficiências. Considerações sobre transtornos do desenvolvimento e necessidades educacionais especiais. Diversidade, Arte e Saúde. Necessidades educacionais especiais, família e sociedade. Políticas públicas e legislação. Educação e sociedade Inclusiva. Acessibilidade. A pessoa com necessidades educacionais especiais e o mundo do trabalho. Possibilidades de capacitação do educador. Linguagem e comunicação, tecnologia da informação. Valores em Educação. Educação inclusiva na multi/inter e transdisciplinaridade.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-ESP050-OPT",
+          "turma": "Optativa (LF, LM e LQ)",
+          "professor": "Vanessa Correia",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-MAT029",
+      "codigo": "MAT029",
+      "codigoPpc": "MAT029",
+      "nome": "Tópicos Complementares de Matemática",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Física",
+      "pedagogica": false,
+      "ementa": "Números complexos, funções de variáveis complexas, Fórmula de Euler. Série de Fourier e Transformada de Fourier. Equações diferenciais parciais na física. A corda estendida. Método de separação de variáveis. Equação de Laplace. Funções especiais: Polinômios de Legendre e funções de Bessel.",
+      "prerequisitos": [
+        "LMA19009"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Cleber Haubrichs dos Santos"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-MAT029-OPT",
+          "turma": "Optativa (LF)",
+          "professor": "Cleber Santos",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-CURR",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "Currículo e Sociedade",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Histórico e evolução das teorias curriculares no Brasil, caracterizando conceitos básicos, assim como sua aplicabilidade prática no ambiente organizacional. Abordagem sobre a contribuição do currículo e programas no desenvolvimento do sujeito histórico-político e social. Implicações das políticas educacionais (DCNs, BNCC, LDB, pareceres, normas...) na efetivação curricular no cotidiano organizacional. Promover o conhecimento amplo sobre elaboração do planejamento curricular.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-CURR-OPT",
+          "turma": "Optativa (LF, LM e LQ)",
+          "professor": "Sandra Viana",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-FIS017",
+      "codigo": "FIS017",
+      "codigoPpc": "FIS017",
+      "nome": "Introdução à Astronomia e Gravitação",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Física",
+      "pedagogica": false,
+      "ementa": "ASTRONOMIA E O UNIVERSO: método científico, sistema solar, estrelas e evolução estelar, galáxias e cosmologia, ângulos e distâncias astronômicas. A ESFERA CELESTE: astronomia antiga, constelações, movimentos do céu, estações do ano, precessão, calendário. ECLIPSES E O MOVIMENTO DA LUA. GRAVITAÇÃO: modelos geocêntricos e heliocêntricos, Tycho Brahe, leis de Kepler, Galileu, gravitação de Newton, energia e campo gravitacional, forças de maré. A NATUREZA DA LUZ. ÓPTICA E TELESCÓPIOS.",
+      "prerequisitos": [
+        "LMA19046"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Eduardo Seperuelo Duarte"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-FIS017-OPT",
+          "turma": "Optativa (LF)",
+          "professor": "Eduardo Duarte",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Terça",
+              "slotId": "N2"
+            },
+            {
+              "dia": "Terça",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-LCDIV",
+      "codigo": "OPT-LCD",
+      "codigoPpc": "—",
+      "nome": "Linguagem, Cultura e Diversidade",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Disciplina optativa ofertada na grade atual (horário especial de Quarta-feira, 16h20 às 17h50). Ementa específica não consta no PPC de 2018 — consulte o SIGAA/coordenação para o plano detalhado.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-LCDIV-OPT",
+          "turma": "Optativa (4ªf 16h20–17h50)",
+          "professor": "Janaina Corenza",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "T3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-AVED",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "Avaliação Educacional",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Perspectivas teóricas da avaliação educacional. Avaliação e exame: caracterização e distinções. O papel do erro na avaliação. Conceitos e funções da avaliação. Critérios de avaliação. Análise de instrumentos de avaliação.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-AVED-OPT",
+          "turma": "Optativa",
+          "professor": "Patricia Costa",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-ESP055",
+      "codigo": "ESP055",
+      "codigoPpc": "ESP055",
+      "nome": "Educação de Jovens e Adultos",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Estudo de temas sociais, políticos e econômicos da atualidade, relacionados à formação do professor que atuará na Educação de Jovens e Adultos, enfatizando concepções e práticas educativas e, em especial, o legado de Paulo Freire.",
+      "observacao": "Sem pré-requisitos segundo a Tabela 10 (p. 38) do PPC.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-ESP055-OPT",
+          "turma": "Optativa (LF, LM e LQ)",
+          "professor": "Sandra Viana",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-ESP007",
+      "codigo": "ESP007",
+      "codigoPpc": "ESP007",
+      "nome": "Divulgação e Eventos Científicos",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Artes e Produção Cultural",
+      "pedagogica": false,
+      "ementa": "1- A ciência no Brasil e no mundo; 2 - A história da divulgação científica no Brasil; 3 - A educação popular; 4 - A ciência no teatro e cinema; 5 - Jornalismo científico; 6 - Os museus e centros de ciências: histórico e perspectivas atuais; 7 - Movimento e linguagem na divulgação científica; 8 - Ciência na literatura; 9 - Organização de exposições e eventos científicos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-ESP007-OPT",
+          "turma": "Optativa (PC, LM e LF — 4ªf 09h00–12h00)",
+          "professor": "Veronica Velloso",
+          "turno": "Manhã",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "M2"
+            },
+            {
+              "dia": "Quarta",
+              "slotId": "M3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-TIF121",
+      "codigo": "TIF121",
+      "codigoPpc": "TIF121",
+      "nome": "Tratamento de Dados",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Física",
+      "pedagogica": false,
+      "ementa": "Sistema Internacional de Unidades; medição direta e indireta; Regras de arredondamento da ABNT NBR 5891 e IBGE; algarismos significativos; Estatística, população, amostra, medidas de tendência central (média, mediana, moda), medidas de dispersão (desvio padrão, amplitude, variância), quartis, percentis, box-plot, z-score, histogramas; Distribuições normal, t-Student, uniforme e retangular; Estrutura metrológica, erros de medição, calibração, propagação de incertezas; Interpolação; Regressão linear.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Wanderley Carreira de Souza Junior"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-TIF121-OPT",
+          "turma": "Optativa (LF)",
+          "professor": "Wanderley Souza",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quarta",
+              "slotId": "N3"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "N3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-DOCON",
+      "codigo": "XXXX",
+      "codigoPpc": "XXXX",
+      "nome": "Formação de Professores para a Docência On-line",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Fundamentos da educação on-line. Teorias e modelos de aprendizagem. Avaliação da aprendizagem em educação on-line. Ambientes virtuais de ensino e aprendizagem (AVEA). Interação em contexto digital. Design de cursos e materiais didáticos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT-DOCON-OPT",
+          "turma": "Optativa (5ªf 16h20–17h50)",
+          "professor": "Patricia Costa",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "T3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-HCA",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "História e Cultura Africana e Afro-Brasileira no Contexto Escolar",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Africanos no Brasil: Origens e Contribuições. Diáspora Negra. Raça, racismo, preconceito e etnia: conceitos e implicações. O ensino da história e cultura afro-brasileira no contexto escolar brasileiro. A educação na perspectiva da superação do racismo e do respeito à diversidade.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Janaina de Azevedo Corenza"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-HCA-OPT",
+          "turma": "Optativa (LF, LM e LQ)",
+          "professor": "Janaina Corenza",
+          "turno": "Noite",
+          "horarios": [
+            {
+              "dia": "Quinta",
+              "slotId": "N2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-LCD006",
+      "codigo": "LCD006",
+      "codigoPpc": "LCD006",
+      "nome": "Espanhol I",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Introdução ao ensino do Espanhol. Aquisição de estruturas básicas da língua: léxico, sintaxe, semântica e pronúncia. Ênfase no desenvolvimento das quatro habilidades comunicativas: leitura, compreensão e produção oral e escrita em situações práticas da vida cotidiana.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Dayenny Neves Miranda"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-LCD006-OPT",
+          "turma": "Optativa Línguas Estrangeiras",
+          "professor": "Dayenny Miranda",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "T1"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "T1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-LCD007",
+      "codigo": "LCD007",
+      "codigoPpc": "LCD007",
+      "nome": "Espanhol II",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Ampliação das estruturas básicas da língua espanhola, bem como de sua dimensão sociocultural por meio do desenvolvimento das quatro habilidades comunicativas. Práticas orais e escritas voltadas à aquisição de aspectos linguístico-discursivos adequados a situações cotidianas.",
+      "prerequisitos": [
+        "OPT-LCD006"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Dayenny Neves Miranda"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-LCD007-OPT",
+          "turma": "Optativa Línguas Estrangeiras",
+          "professor": "Dayenny Miranda",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "T2"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "T2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-LCD008",
+      "codigo": "LCD008",
+      "codigoPpc": "LCD008",
+      "nome": "Espanhol III",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Aprofundamento das estruturas do ensino de língua espanhola e de sua dimensão sociocultural, aprimorando as quatro habilidades comunicativas (leitura, escrita, fala e audição) e a produção e compreensão de textos orais e escritos com coesão e coerência.",
+      "prerequisitos": [
+        "OPT-LCD007"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Dayenny Neves Miranda"
+      ],
+      "ofertas": [
+        {
+          "turmaId": "OPT-LCD008-OPT",
+          "turma": "Optativa Línguas Estrangeiras",
+          "professor": "Dayenny Miranda",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "T3"
+            },
+            {
+              "dia": "Sexta",
+              "slotId": "T3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT01602",
+      "codigo": "OPT01602",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos em Educação Matemática I",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre. Objetivo geral: Apresentar aos alunos os principais obstáculos epistemológicos presentes na educação básica e refletir sobre como organizar o currículo de Matemática.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": [
+        {
+          "turmaId": "OPT01602-EXT",
+          "turma": "Turma Extra (Optativa)",
+          "professor": "Vilmar Fonseca",
+          "turno": "Tarde",
+          "horarios": [
+            {
+              "dia": "Segunda",
+              "slotId": "T2"
+            },
+            {
+              "dia": "Segunda",
+              "slotId": "T3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPT-MAT003",
+      "codigo": "MAT003",
+      "codigoPpc": "MAT003",
+      "nome": "Álgebra III",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Teoria de Corpos. Extensões algébricas dos racionais, adjunção de raízes, grau da extensão, corpos de decomposição. Extensões transcendentes, grau de transcendência. Construção com régua e compasso. Teoria de Galois. Extensões normais, separáveis e galoisianas. A correspondência de Galois. Solubilidade por meio de radicais.",
+      "prerequisitos": [
+        "LMA19002",
+        "LMA19004"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT031",
+      "codigo": "MAT031",
+      "codigoPpc": "MAT031",
+      "nome": "Análise Complexa",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Revisão das principais propriedades de números complexos e funções holomorfas. Domínio conexo. Integração complexa: o teorema de Cauchy-Goursat, fórmula integral de Cauchy, teorema de Morera, teorema de Liouville, teorema fundamental da álgebra e teorema do máximo. Funções analíticas e sua relação com funções holomorfas. Séries de Laurent. Teoria dos resíduos e o cálculo de integrais.",
+      "prerequisitos": [
+        "LMA19049",
+        "LMA19052"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT006",
+      "codigo": "MAT006",
+      "codigoPpc": "MAT006",
+      "nome": "Análise no Rⁿ",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Topologia do espaço euclidiano n-dimensional. Caminhos diferenciáveis no Rⁿ, integral de linha. Funções reais de n variáveis, derivadas parciais, funções C¹, Teorema de Schwarz, pontos críticos, funções implícitas e superfícies. Aplicações diferenciáveis do Rⁿ no Rᵐ. A derivada como uma transformação linear. Jacobiana. Aplicação inversa, Aplicação implícita.",
+      "prerequisitos": [
+        "LMA19052",
+        "LMA19004"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-CVARC",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Cálculo de Funções de Uma Variável Complexa",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Revisão das principais propriedades de números complexos. Continuidade e holomorfia. Regras de derivação. Equações de Cauchy-Riemann. Funções complexas elementares. Logaritmo complexo e potências. Parametrização de curvas complexas. Integral de linha complexa. Teorema de Cauchy-Goursat, fórmula integral de Cauchy, Morera, Liouville e Teorema Fundamental da Álgebra. Séries de potências, Laurent, singularidades e resíduos.",
+      "prerequisitos": [
+        "LMA19049",
+        "LMA19009"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT021",
+      "codigo": "MAT021",
+      "codigoPpc": "MAT021",
+      "nome": "Geometria Diferencial",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Curvas planas e no espaço, curva regular, comprimento de arco, fórmulas de Frenet, Teorema Fundamental das curvas. Superfícies regulares, plano tangente, orientabilidade, áreas, comprimentos e ângulos: primeira forma fundamental, aplicação de Gauss, curvaturas principais, curvatura gaussiana, curvatura média, classificação dos pontos de uma superfície.",
+      "prerequisitos": [
+        "LMA19009",
+        "LMA19004"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Eduardo Silva Ferreira"
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ESP017",
+      "codigo": "ESP017",
+      "codigoPpc": "ESP017",
+      "nome": "História da Matemática no Brasil",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "A Universidade Portuguesa: origens e importância para a matemática do Brasil. As Escolas Jesuítas. A vinda da família real. Academia Real Militar. Influência do Positivismo no meio intelectual brasileiro. Vida e obra de personalidades centrais na produção científica brasileira. As primeiras teses apresentadas a partir da escola militar.",
+      "prerequisitos": [
+        "LMA19024"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ESP042",
+      "codigo": "ESP042",
+      "codigoPpc": "ESP042",
+      "nome": "Técnicas de Resolução de Problemas",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "As quatro fases de resolução de um problema, abordagens diversas: tentativa e erro, submetas, contradição, trabalhando de trás para frente, problemas geométricos, problemas envolvendo contagem, problemas de lógica, problemas de Álgebra, problemas de demonstração, problemas diversos.",
+      "prerequisitos": [
+        "LMA19038"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT035",
+      "codigo": "MAT035",
+      "codigoPpc": "MAT035",
+      "nome": "Tópicos Especiais em Álgebra",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Temas complementares em álgebra abstrata.",
+      "prerequisitos": [
+        "LMA19002"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEAL",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais em Álgebra Linear",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Operadores ortogonais, operadores simétricos, Teorema Espectral, formas bilineares e formas quadráticas. Espaços vetoriais complexos. Aplicações de álgebra linear.",
+      "prerequisitos": [
+        "LMA19004"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT036",
+      "codigo": "MAT036",
+      "codigoPpc": "MAT036",
+      "nome": "Tópicos Especiais em Análise",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Temas complementares em Análise Matemática.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEM1",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais de Matemática I",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre em Matemática com abordagem de tópicos consoantes com a atualização contínua do curso e de interesse do Corpo Docente/Corpo Discente.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEM2",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais de Matemática II",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre em Matemática com abordagem de tópicos consoantes com a atualização contínua do curso e de interesse do Corpo Docente/Corpo Discente.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEM3",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais de Matemática III",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre em Matemática com abordagem de tópicos consoantes com a atualização contínua do curso e de interesse do Corpo Docente/Corpo Discente.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEM4",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais de Matemática IV",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre em Matemática com abordagem de tópicos consoantes com a atualização contínua do curso e de interesse do Corpo Docente/Corpo Discente.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TECG",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais em Construções Geométricas",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Temas complementares sobre Construções Geométricas.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MAT038",
+      "codigo": "MAT038",
+      "codigoPpc": "MAT038",
+      "nome": "Tópicos Especiais em Geometria",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Temas complementares sobre Geometria.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TENC",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos Especiais em Números Complexos",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Matemática",
+      "pedagogica": false,
+      "ementa": "Temas complementares sobre Números Complexos.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-AVA",
+      "codigo": "OPT-AVA",
+      "codigoPpc": "—",
+      "nome": "Ambientes Virtuais de Aprendizagem",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Introdução aos Ambientes Virtuais de Aprendizagem (AVA). Processo de ensino e aprendizagem em um AVA em diferentes contextos. Tecnologia em AVAs. Análise e prática didática com as ferramentas de um AVA. Avaliação de usabilidade de um AVA. Novas tendências em e-learning e e-training corporativos. Análise, modelagem e desenvolvimento de protótipo de um AVA.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-AVAPR",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "Avaliação da Aprendizagem",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Concepções e trajetória da avaliação; Avaliação educacional - Programas institucionais de avaliação e Avaliação contínua. Avaliação de desempenho. Avaliação da aprendizagem – tipos de avaliação e elaboração de propostas avaliativas. Avaliação e formação do sujeito. A avaliação formal e tecnicista; A avaliação formativa; Planejamento e avaliação. Instrumentos de avaliação. Perguntas propositivas. Avaliação e Tomada de decisão.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TIF127",
+      "codigo": "TIF127",
+      "codigoPpc": "TIF127",
+      "nome": "Ciência, Tecnologia, Sociedade e Ambiente",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "O movimento CTSA: Análise das concepções e relações existentes entre a ciência, a tecnologia, a sociedade e o ambiente, salientando a importância das questões éticas e políticas. Desenvolvimento tecnológico e desenvolvimento social. As noções de risco e de impacto tecnológico e ambiental. A abordagem CTSA e as diretrizes curriculares; O ensino CTSA na sala de aula.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Ismárcia Gonçalves da Silva"
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ESP019",
+      "codigo": "ESP019",
+      "codigoPpc": "ESP019",
+      "nome": "História e Filosofia da Ciência II",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "1 – Crítica à visão racionalista; 1.1 – Crítica à razão pura: Immanuel Kant; 2 – A Mecânica Pós-newtoniana; 3 – Metafísica; 4 – Teoria Atômica Moderna; 5 – Relativismo Epistêmico; 6 – Relatividade: precursores de Einstein; 7 – A natureza genética da evolução; 8 – A ciência experimental; 9 – O cientista como pessoa: a responsabilidade do cientista; 10 – A comunidade científica; 11 – Ciência e tecnologia.",
+      "prerequisitos": [
+        "LMA19025"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-MIEM",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "Metodologia de Investigação em Educação Matemática",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Parte 1: O contexto da investigação em Educação Matemática (quantitativas, qualitativas, mistas). Parte 2: O processo de investigação: formulação do problema, revisão da literatura, survey, experimental, etnográfico, estudo de caso, investigação-ação, narrativa. Parte 3: Métodos e técnicas de recolha de dados: amostra, entrevista, questionário, observação, testes e escalas. Parte 4: Qualidade e ética da investigação em Educação Matemática.",
+      "prerequisitos": [
+        "LMA19014",
+        "LMA19035"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TICAEC",
+      "codigo": "ESP026",
+      "codigoPpc": "ESP026",
+      "nome": "Tecnologias da Informação e Comunicação Aplicadas ao Ensino de Ciências",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Histórico da informática educativa no Brasil; A informática na educação: estado atual, tendências e perspectivas; Uso das Tecnologias da informação e comunicação (TIC's) como recurso pedagógico; Importância da capacitação e o papel do professor.",
+      "prerequisitos": [
+        "LMA19014"
+      ],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TDE",
+      "codigo": "ESPXXX",
+      "codigoPpc": "ESPXXX",
+      "nome": "Tecnologias Digitais na Educação",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Ensino e Pesquisa",
+      "pedagogica": false,
+      "ementa": "Usos pedagógicos das tecnologias digitais de informação e comunicação (TDIC). Educação na cultura digital. Linguagens digitais. Estilos de aprendizagem e o uso das tecnologias. Recursos Educacionais Abertos. Objetos de aprendizagem.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEMAT2",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos em Educação Matemática II",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre. Objetivo geral: Apresentar aos alunos os principais obstáculos epistemológicos presentes na educação básica e refletir sobre como organizar o currículo de Matemática.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEMAT3",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos em Educação Matemática III",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre. Objetivo geral: Apresentar aos alunos os principais obstáculos epistemológicos presentes na educação básica e refletir sobre como organizar o currículo de Matemática.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-TEMAT4",
+      "codigo": "MATXXX",
+      "codigoPpc": "MATXXX",
+      "nome": "Tópicos em Educação Matemática IV",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Educação Matemática",
+      "pedagogica": false,
+      "ementa": "Ementa livre. Objetivo geral: Apresentar aos alunos os principais obstáculos epistemológicos presentes na educação básica e refletir sobre como organizar o currículo de Matemática.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-INT",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês Introdutório",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Desenvolvimento das habilidades de compreensão e produção orais e escritas equivalentes ao nível pré-A1 do QECR. Reconhecimento e produção de estruturas e vocabulário básicos, tais como cumprimentos, alfabeto, números, nacionalidades, profissões e atividades diárias.",
+      "prerequisitos": [],
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-A11",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês A1.1",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Desenvolvimento das habilidades de compreensão e produção orais e escritas equivalentes ao nível A1.1 do QECR. Reconhecimento de palavras familiares e expressões muito básicas relativas ao próprio aluno, sua família e o seu meio circundante concreto mais imediato.",
+      "prerequisitos": [
+        "OPT-ING-INT"
+      ],
+      "observacao": "Ou teste de nivelamento.",
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-A12",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês A1.2",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Desenvolvimento das habilidades de compreensão e produção orais e escritas equivalentes ao nível A1.2 do QECR. Reconhecimento de palavras familiares e expressões muito básicas relativas ao próprio aluno, família, meio circundante imediato e ideias mais abstratas.",
+      "prerequisitos": [
+        "OPT-ING-A11"
+      ],
+      "observacao": "Ou teste de nivelamento.",
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-A21",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês A2.1",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Desenvolvimento das habilidades de compreensão e produção orais e escritas equivalentes ao nível A2.1 do QECR. Compreensão de frases isoladas e expressões frequentes relacionadas com áreas de prioridade imediata e rotinas simples.",
+      "prerequisitos": [
+        "OPT-ING-A12"
+      ],
+      "observacao": "Ou teste de nivelamento.",
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Cassiano Luiz do Carmo Santos"
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-A22",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês A2.2",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 54,
+      "creditos": 4,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Desenvolvimento das habilidades de compreensão e produção orais e escritas equivalentes ao nível A2.2 do QECR. Compreensão de expressões frequentes relacionadas a situações cotidianas e descrição simples de formação, meio circundante e necessidades imediatas.",
+      "prerequisitos": [
+        "OPT-ING-A21"
+      ],
+      "observacao": "Ou teste de nivelamento.",
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Viviane de Guanabara Mury"
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "OPT-ING-CONV",
+      "codigo": "LCDXXX",
+      "codigoPpc": "LCDXXX",
+      "nome": "Inglês Conversação",
+      "tipo": "optativa",
+      "periodo": null,
+      "cargaHoraria": 27,
+      "creditos": 2,
+      "area": "Linguagens e Códigos",
+      "pedagogica": false,
+      "ementa": "Aprimoramento da habilidade de produção oral equivalente ao nível B1 do QECR. Descrição de experiências, eventos, planos e sonhos; apresentação de opinião e argumentos; narração de histórias; conversas sobre temas familiares e do dia a dia.",
+      "prerequisitos": [
+        "OPT-ING-A22"
+      ],
+      "observacao": "Ou teste de nivelamento.",
+      "historico": {
+        "concluida": false,
+        "semestre": null,
+        "media": null,
+        "frequencia": null,
+        "situacao": null
+      },
+      "professoresAnteriores": [
+        "Viviane de Guanabara Mury"
+      ],
+      "ofertas": []
+    }
+  ]
+}
